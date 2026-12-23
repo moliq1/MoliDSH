@@ -1,0 +1,1 @@
+{"name":"molidsh-lesson-02","private":true,"type":"module","scripts":{"v1":"node v1.ts","v2":"node v2.ts","v3":"node v3.ts","v4":"node v4.ts","v5":"node v5/main.ts","test":"node v5/test.ts"}}
