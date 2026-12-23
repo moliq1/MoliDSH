@@ -1,0 +1,23 @@
+{
+  "name": "molidsh-lesson-12",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "demo": "node harness/demo.ts",
+    "test": "node --test --test-timeout=15000 test.ts events-test.ts lifecycle-test.ts resources-test.ts harness/integration-test.ts harness/adapter-test.ts harness/tool-test.ts harness/session-test.ts harness/ce-test.ts",
+    "check": "tsc --noEmit",
+    "demo:di": "node demo.ts",
+    "demo:events": "node events-demo.ts",
+    "demo:lifecycle": "node lifecycle-demo.ts",
+    "cli": "node harness/cli.ts",
+    "web": "node harness/web-main.ts",
+    "demo:resources": "node resources-demo.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/node": "^22.0.0"
+  }
+}

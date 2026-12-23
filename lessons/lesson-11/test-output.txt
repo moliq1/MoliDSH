@@ -1,0 +1,540 @@
+TAP version 13
+# (node:2881) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: emit is synchronous and ordered, ignores values
+ok 1 - emit is synchronous and ordered, ignores values
+  ---
+  duration_ms: 3.597697
+  type: 'test'
+  ...
+# Subtest: prepend and exact registration identity
+ok 2 - prepend and exact registration identity
+  ---
+  duration_ms: 0.850362
+  type: 'test'
+  ...
+# Subtest: off old list cannot delete new list
+ok 3 - off old list cannot delete new list
+  ---
+  duration_ms: 0.472862
+  type: 'test'
+  ...
+# Subtest: snapshot during dispatch
+ok 4 - snapshot during dispatch
+  ---
+  duration_ms: 0.987414
+  type: 'test'
+  ...
+# Subtest: thisArg and arrow lexical this
+ok 5 - thisArg and arrow lexical this
+  ---
+  duration_ms: 0.521752
+  type: 'test'
+  ...
+# Subtest: emit ignores pending promise but records rejected promise
+ok 6 - emit ignores pending promise but records rejected promise
+  ---
+  duration_ms: 8.003074
+  type: 'test'
+  ...
+# Subtest: emit sync exception is fail fast
+ok 7 - emit sync exception is fail fast
+  ---
+  duration_ms: 0.756113
+  type: 'test'
+  ...
+# Subtest: parallel starts both before gate resolves
+ok 8 - parallel starts both before gate resolves
+  ---
+  duration_ms: 0.597008
+  type: 'test'
+  ...
+# Subtest: parallel waits for all and aggregates sync and async errors
+ok 9 - parallel waits for all and aggregates sync and async errors
+  ---
+  duration_ms: 1.085198
+  type: 'test'
+  ...
+# Subtest: serial awaits then short circuits
+ok 10 - serial awaits then short circuits
+  ---
+  duration_ms: 0.921051
+  type: 'test'
+  ...
+# Subtest: bail predicate includes 0 empty string NaN true
+ok 11 - bail predicate includes 0 empty string NaN true
+  ---
+  duration_ms: 0.672757
+  type: 'test'
+  ...
+# Subtest: bail rejects async listener
+ok 12 - bail rejects async listener
+  ---
+  duration_ms: 0.458832
+  type: 'test'
+  ...
+# Subtest: no listeners: empty dispatch and default waterfall
+ok 13 - no listeners: empty dispatch and default waterfall
+  ---
+  duration_ms: 0.491464
+  type: 'test'
+  ...
+# Subtest: waterfall onion sync and result transform
+ok 14 - waterfall onion sync and result transform
+  ---
+  duration_ms: 0.472403
+  type: 'test'
+  ...
+# Subtest: waterfall short circuit and double next protection
+ok 15 - waterfall short circuit and double next protection
+  ---
+  duration_ms: 0.596184
+  type: 'test'
+  ...
+# Subtest: waterfall async onion
+ok 16 - waterfall async onion
+  ---
+  duration_ms: 0.81125
+  type: 'test'
+  ...
+# Subtest: internal dispatch no recursion, bound this and original args
+ok 17 - internal dispatch no recursion, bound this and original args
+  ---
+  duration_ms: 0.511535
+  type: 'test'
+  ...
+# Subtest: plugin disposal removes only its own hook
+ok 18 - plugin disposal removes only its own hook
+  ---
+  duration_ms: 2.442562
+  type: 'test'
+  ...
+# Subtest: failed setup rolls back listeners
+ok 19 - failed setup rolls back listeners
+  ---
+  duration_ms: 1.079411
+  type: 'test'
+  ...
+# Subtest: dependency hotplug removes and restores exactly one hook
+ok 20 - dependency hotplug removes and restores exactly one hook
+  ---
+  duration_ms: 3.976188
+  type: 'test'
+  ...
+# Subtest: tool guard denies, post/result still fire, unload guard restores execution
+ok 21 - tool guard denies, post/result still fire, unload guard restores execution
+  ---
+  duration_ms: 2.145864
+  type: 'test'
+  ...
+# Subtest: tool failure result and unknown tool
+ok 22 - tool failure result and unknown tool
+  ---
+  duration_ms: 0.666498
+  type: 'test'
+  ...
+# Subtest: lifecycle diagnostics cannot break coordinator
+ok 23 - lifecycle diagnostics cannot break coordinator
+  ---
+  duration_ms: 0.55524
+  type: 'test'
+  ...
+# (node:2882) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: independent fibers initialize concurrently; ready is local
+ok 24 - independent fibers initialize concurrently; ready is local
+  ---
+  duration_ms: 14.746345
+  type: 'test'
+  ...
+# Subtest: independent child can be awaited by loading parent
+ok 25 - independent child can be awaited by loading parent
+  ---
+  duration_ms: 2.183344
+  type: 'test'
+  ...
+# Subtest: same fiber no overlapping setup; latest configuration wins
+ok 26 - same fiber no overlapping setup; latest configuration wins
+  ---
+  duration_ms: 7.98409
+  type: 'test'
+  ...
+# Subtest: configuration update before setup skips obsolete callback
+ok 27 - configuration update before setup skips obsolete callback
+  ---
+  duration_ms: 3.302832
+  type: 'test'
+  ...
+# Subtest: update during unloading uses latest config
+ok 28 - update during unloading uses latest config
+  ---
+  duration_ms: 2.034899
+  type: 'test'
+  ...
+# Subtest: provider config update keeps uid, changes revision, restarts consumer
+ok 29 - provider config update keeps uid, changes revision, restarts consumer
+  ---
+  duration_ms: 3.677479
+  type: 'test'
+  ...
+# Subtest: provider withdrawal during LOADING drains stale setup before close
+ok 30 - provider withdrawal during LOADING drains stale setup before close
+  ---
+  duration_ms: 29.976521
+  type: 'test'
+  ...
+# Subtest: dispose during update wins over restart
+ok 31 - dispose during update wins over restart
+  ---
+  duration_ms: 0.943234
+  type: 'test'
+  ...
+# Subtest: failed configuration does not spin; corrected config retries
+ok 32 - failed configuration does not spin; corrected config retries
+  ---
+  duration_ms: 3.603623
+  type: 'test'
+  ...
+# Subtest: failed setup rolls back services and listeners; explicit restart retries
+ok 33 - failed setup rolls back services and listeners; explicit restart retries
+  ---
+  duration_ms: 2.327548
+  type: 'test'
+  ...
+# Subtest: failure with falsy reason still has FAILED state
+ok 34 - failure with falsy reason still has FAILED state
+  ---
+  duration_ms: 0.89397
+  type: 'test'
+  ...
+# Subtest: slow unloading does not block unrelated plugin activation
+ok 35 - slow unloading does not block unrelated plugin activation
+  ---
+  duration_ms: 1.673683
+  type: 'test'
+  ...
+# Subtest: parallel disposals and root teardown clean once
+ok 36 - parallel disposals and root teardown clean once
+  ---
+  duration_ms: 1.301626
+  type: 'test'
+  ...
+# (node:2888) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: disposable list identity, reverse snapshot and idempotent removal
+ok 37 - disposable list identity, reverse snapshot and idempotent removal
+  ---
+  duration_ms: 1.548444
+  type: 'test'
+  ...
+# Subtest: sync acquisition and callable thenable; await returns plain disposer
+ok 38 - sync acquisition and callable thenable; await returns plain disposer
+  ---
+  duration_ms: 0.652269
+  type: 'test'
+  ...
+# Subtest: concurrent disposal shares task and cleanup executes once
+ok 39 - concurrent disposal shares task and cleanup executes once
+  ---
+  duration_ms: 0.273145
+  type: 'test'
+  ...
+# Subtest: off before acquisition finishes waits and cleans late resource
+ok 40 - off before acquisition finishes waits and cleans late resource
+  ---
+  duration_ms: 0.157622
+  type: 'test'
+  ...
+# Subtest: release joins outstanding manually requested cleanup
+ok 41 - release joins outstanding manually requested cleanup
+  ---
+  duration_ms: 5.2047
+  type: 'test'
+  ...
+# Subtest: strict async LIFO completion, not just start order
+ok 42 - strict async LIFO completion, not just start order
+  ---
+  duration_ms: 0.59539
+  type: 'test'
+  ...
+# Subtest: nested synchronous registration reserves outer slot first
+ok 43 - nested synchronous registration reserves outer slot first
+  ---
+  duration_ms: 0.332523
+  type: 'test'
+  ...
+# Subtest: sync throw rolls back its slot; other resources still release
+ok 44 - sync throw rolls back its slot; other resources still release
+  ---
+  duration_ms: 0.4934
+  type: 'test'
+  ...
+# Subtest: async failure is observable and activation barrier rejects
+ok 45 - async failure is observable and activation barrier rejects
+  ---
+  duration_ms: 0.642432
+  type: 'test'
+  ...
+# Subtest: async invalid cleanup return rejected
+ok 46 - async invalid cleanup return rejected
+  ---
+  duration_ms: 0.540937
+  type: 'test'
+  ...
+# Subtest: cleanup errors aggregated, all remaining cleanups run, duplicate release shares task
+ok 47 - cleanup errors aggregated, all remaining cleanups run, duplicate release shares task
+  ---
+  duration_ms: 0.439923
+  type: 'test'
+  ...
+# Subtest: reporter exception cannot break cleanup
+ok 48 - reporter exception cannot break cleanup
+  ---
+  duration_ms: 0.197576
+  type: 'test'
+  ...
+# Subtest: scope closes admission synchronously
+ok 49 - scope closes admission synchronously
+  ---
+  duration_ms: 0.103539
+  type: 'test'
+  ...
+# Subtest: unawaited async effect delays provider ACTIVE
+ok 50 - unawaited async effect delays provider ACTIVE
+  ---
+  duration_ms: 3.512607
+  type: 'test'
+  ...
+# Subtest: unawaited initialization effect failure rolls back listener and service
+ok 51 - unawaited initialization effect failure rolls back listener and service
+  ---
+  duration_ms: 2.264156
+  type: 'test'
+  ...
+# Subtest: both initialization and rollback errors remain observable
+ok 52 - both initialization and rollback errors remain observable
+  ---
+  duration_ms: 1.479098
+  type: 'test'
+  ...
+# Subtest: dispose during acquisition cancels signal, waits late cleanup, no publish
+ok 53 - dispose during acquisition cancels signal, waits late cleanup, no publish
+  ---
+  duration_ms: 1.017921
+  type: 'test'
+  ...
+# Subtest: dependency loss aborts cooperative setup and preserves pending state
+ok 54 - dependency loss aborts cooperative setup and preserves pending state
+  ---
+  duration_ms: 5.094712
+  type: 'test'
+  ...
+# Subtest: restart replaces signal, old handle cannot dispose new resource
+ok 55 - restart replaces signal, old handle cannot dispose new resource
+  ---
+  duration_ms: 2.365325
+  type: 'test'
+  ...
+# Subtest: manual listener removal does not accumulate live resource entries
+ok 56 - manual listener removal does not accumulate live resource entries
+  ---
+  duration_ms: 22.990638
+  type: 'test'
+  ...
+# Subtest: active-time async effect error reported without restarting service
+ok 57 - active-time async effect error reported without restarting service
+  ---
+  duration_ms: 0.971518
+  type: 'test'
+  ...
+# Subtest: spawn does not block ACTIVE, cancellation joins task before disposal
+ok 58 - spawn does not block ACTIVE, cancellation joins task before disposal
+  ---
+  duration_ms: 4.309086
+  type: 'test'
+  ...
+# Subtest: manual spawn disposal cancels only that task
+ok 59 - manual spawn disposal cancels only that task
+  ---
+  duration_ms: 0.569247
+  type: 'test'
+  ...
+# Subtest: deadline aborts cooperative operation and forwards reason
+ok 60 - deadline aborts cooperative operation and forwards reason
+  ---
+  duration_ms: 6.424239
+  type: 'test'
+  ...
+# Subtest: timeout cannot force noncooperative task to settle
+ok 61 - timeout cannot force noncooperative task to settle
+  ---
+  duration_ms: 1.965527
+  type: 'test'
+  ...
+# Subtest: fast work closes timeout and returns value
+ok 62 - fast work closes timeout and returns value
+  ---
+  duration_ms: 1.053029
+  type: 'test'
+  ...
+# (node:2914) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: root and child share registry but own fiber
+ok 63 - root and child share registry but own fiber
+  ---
+  duration_ms: 2.616931
+  type: 'test'
+  ...
+# Subtest: missing dependencies remain pending
+ok 64 - missing dependencies remain pending
+  ---
+  duration_ms: 1.028114
+  type: 'test'
+  ...
+# Subtest: consumer first, two providers later
+ok 65 - consumer first, two providers later
+  ---
+  duration_ms: 2.718035
+  type: 'test'
+  ...
+# Subtest: provider LOADING is not visible until init completes
+ok 66 - provider LOADING is not visible until init completes
+  ---
+  duration_ms: 1.122895
+  type: 'test'
+  ...
+# Subtest: provider failure never activates consumer
+ok 67 - provider failure never activates consumer
+  ---
+  duration_ms: 2.082946
+  type: 'test'
+  ...
+# Subtest: duplicate provider preserves original
+ok 68 - duplicate provider preserves original
+  ---
+  duration_ms: 0.85424
+  type: 'test'
+  ...
+# Subtest: undeclared property fails, locator still works
+ok 69 - undeclared property fails, locator still works
+  ---
+  duration_ms: 0.86592
+  type: 'test'
+  ...
+# Subtest: get returns undefined if absent; then protocol safe
+ok 70 - get returns undefined if absent; then protocol safe
+  ---
+  duration_ms: 0.187481
+  type: 'test'
+  ...
+# Subtest: consumer cleanup retains snapshot, provider closes later
+ok 71 - consumer cleanup retains snapshot, provider closes later
+  ---
+  duration_ms: 3.539554
+  type: 'test'
+  ...
+# Subtest: replug reuses fiber but creates new service instance
+ok 72 - replug reuses fiber but creates new service instance
+  ---
+  duration_ms: 3.187796
+  type: 'test'
+  ...
+# Subtest: transitive consumers stop before resources close
+ok 73 - transitive consumers stop before resources close
+  ---
+  duration_ms: 2.142768
+  type: 'test'
+  ...
+# Subtest: optional inject child waits and restarts
+ok 74 - optional inject child waits and restarts
+  ---
+  duration_ms: 2.410978
+  type: 'test'
+  ...
+# Subtest: manual revoke keeps provider active; old off cannot remove replacement
+ok 75 - manual revoke keeps provider active; old off cannot remove replacement
+  ---
+  duration_ms: 1.60062
+  type: 'test'
+  ...
+# Subtest: same provider fiber re-provides with new revision
+ok 76 - same provider fiber re-provides with new revision
+  ---
+  duration_ms: 2.585127
+  type: 'test'
+  ...
+# Subtest: root provide and revoke
+ok 77 - root provide and revoke
+  ---
+  duration_ms: 0.798501
+  type: 'test'
+  ...
+# Subtest: object inject keys and deduplication
+ok 78 - object inject keys and deduplication
+  ---
+  duration_ms: 0.847403
+  type: 'test'
+  ...
+# Subtest: dispose pending consumer prevents later activation
+ok 79 - dispose pending consumer prevents later activation
+  ---
+  duration_ms: 0.682426
+  type: 'test'
+  ...
+# Subtest: dispose loading provider before publishing
+ok 80 - dispose loading provider before publishing
+  ---
+  duration_ms: 1.054779
+  type: 'test'
+  ...
+# Subtest: dependency withdrawn during loading consumer
+ok 81 - dependency withdrawn during loading consumer
+  ---
+  duration_ms: 1.207072
+  type: 'test'
+  ...
+# Subtest: parent restart disposes prior child then creates a new one
+ok 82 - parent restart disposes prior child then creates a new one
+  ---
+  duration_ms: 1.103432
+  type: 'test'
+  ...
+# Subtest: unsatisfied cyclic graph stays pending without busy loop
+ok 83 - unsatisfied cyclic graph stays pending without busy loop
+  ---
+  duration_ms: 0.590966
+  type: 'test'
+  ...
+# Subtest: cleanup failure isolated, other cleanup still runs
+ok 84 - cleanup failure isolated, other cleanup still runs
+  ---
+  duration_ms: 0.463168
+  type: 'test'
+  ...
+# Subtest: class static provide and init hook
+ok 85 - class static provide and init hook
+  ---
+  duration_ms: 0.513113
+  type: 'test'
+  ...
+# Subtest: registry identity still shared for multiple instances
+ok 86 - registry identity still shared for multiple instances
+  ---
+  duration_ms: 0.506921
+  type: 'test'
+  ...
+# Subtest: reserved service name is rejected
+ok 87 - reserved service name is rejected
+  ---
+  duration_ms: 1.31767
+  type: 'test'
+  ...
+1..87
+# tests 87
+# suites 0
+# pass 87
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 566.83817

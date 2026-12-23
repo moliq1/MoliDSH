@@ -1,0 +1,38 @@
+model#1: pending -> loading
+setup model A
+logger#3: pending -> loading
+independent logger ready
+logger#3: loading -> active
+while model waits: loading pending active
+model#1: loading -> unloading
+cleanup model A
+model#1: unloading -> pending
+model#1: pending -> loading
+setup model C
+model#1: loading -> active
+agent#2: pending -> loading
+agent sees C
+agent#2: loading -> active
+after updates: C provider uid: 1 consumer epoch: 0|1:2
+model#1: active -> unloading
+agent#2: active -> unloading
+cleanup agent C
+agent#2: unloading -> pending
+cleanup model C
+model#1: unloading -> pending
+model#1: pending -> loading
+setup model D
+model#1: loading -> active
+agent#2: pending -> loading
+agent sees D
+agent#2: loading -> active
+after hot reload: D provider uid: 1 consumer epoch: 0|1:3
+root#0: active -> unloading
+model#1: active -> unloading
+agent#2: active -> unloading
+logger#3: active -> unloading
+cleanup agent D
+logger#3: unloading -> disposed
+agent#2: unloading -> disposed
+cleanup model D
+model#1: unloading -> disposed

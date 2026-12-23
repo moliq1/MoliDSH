@@ -1,0 +1,31 @@
+(node:4298) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Session: e8ba677d-3de0-428f-a271-c0be9f0a0c5a
+{"type":"status","status":"busy"}
+{"type":"request","step":1}
+{"type":"context","estimated":362,"limit":6912,"dropped":0}
+{"type":"text","text":"正在调用工具。\n"}
+{"type":"tool","id":"6cb6869a-233c-45e6-9bfd-1c7119d136fe","name":"add"}
+{"type":"tool","id":"6cb6869a-233c-45e6-9bfd-1c7119d136fe","name":"add","result":{"content":"42","isError":false}}
+{"type":"request","step":2}
+{"type":"context","estimated":445,"limit":6912,"dropped":0}
+{"type":"text","text":"工具结果："}
+{"type":"text","text":"42"}
+{"type":"status","status":"idle"}
+RESULT 工具结果：42
+DENY 工具结果：[DENIED] 需要审批但未配置审批器
+{"type":"status","status":"busy"}
+{"type":"request","step":1}
+{"type":"context","estimated":593,"limit":6912,"dropped":0}
+{"type":"text","text":"正在调用工具。\n"}
+{"type":"tool","id":"62c94b2f-4b55-440c-8b36-734b3abc486b","name":"demo__echo"}
+{"type":"tool","id":"62c94b2f-4b55-440c-8b36-734b3abc486b","name":"demo__echo","result":{"content":"MCP echo: hello","isError":false}}
+{"type":"request","step":2}
+{"type":"context","estimated":683,"limit":6912,"dropped":0}
+{"type":"text","text":"工具结果："}
+{"type":"text","text":"MCP echo: hello"}
+{"type":"status","status":"idle"}
+ALLOW 工具结果：MCP echo: hello
+FORK 56e8f853-d8f6-4880-81e0-7c1a74295e0b parent { id: 'e8ba677d-3de0-428f-a271-c0be9f0a0c5a', through: 13 }
+Agent activation 1 -> 2
+Session still idle

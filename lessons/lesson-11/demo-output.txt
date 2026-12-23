@@ -1,0 +1,23 @@
+(node:2864) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+mock-mcp: pending -> loading
+begin acquiring connection
+provider visible: undefined
+cancel requested: true
+late connection opened, aborted: true
+mock-mcp: loading -> unloading
+late connection closed
+mock-mcp: unloading -> disposed
+connections: 0 listeners: 0
+worker: pending -> loading
+worker running
+worker: loading -> active
+worker ready: active
+worker: active -> unloading
+worker finally
+worker: unloading -> disposed
+unsubscribe begin
+unsubscribe end
+close connection
+cleanup error count: 1
+timeout: AbortError

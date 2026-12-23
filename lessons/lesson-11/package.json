@@ -1,0 +1,20 @@
+{
+  "name": "molidsh-lesson-11",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "demo": "node resources-demo.ts",
+    "test": "node --test test.ts events-test.ts lifecycle-test.ts resources-test.ts",
+    "check": "tsc --noEmit",
+    "demo:di": "node demo.ts",
+    "demo:events": "node events-demo.ts",
+    "demo:lifecycle": "node lifecycle-demo.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/node": "^22.0.0"
+  }
+}

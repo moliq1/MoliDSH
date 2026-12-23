@@ -1,0 +1,16 @@
+import { Context } from './index.ts'
+import { AgentLoop, ToolRuntime, model } from './services.ts'
+const app = new Context()
+const agent = app.plugin(AgentLoop)
+await app.flush()
+console.log('1', agent.state, 'missing:', app.reflect.missing(agent))
+app.plugin(ToolRuntime)
+const first = app.plugin(model, { name: 'Mock DeepSeek' })
+await app.flush()
+console.log('2', agent.state, app.agentLoop.run('hello'))
+await first.dispose()
+console.log('3', agent.state, app.get('agentLoop'))
+app.plugin(model, { name: 'Mock Qwen' })
+await app.flush()
+console.log('4', agent.state, app.agentLoop.run('hello'))
+await app.dispose()
