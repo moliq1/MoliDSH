@@ -1,0 +1,17 @@
+- id: schedule
+  disabled: true
+
+- id: office-kit
+  disabled: true
+
+- id: compaction-basic
+  config:
+    headroomTokens: 8192
+
+- insert:
+    - id: stock-research
+      name: './plugins/stock-research.mjs'
+
+    - id: financial-data
+      name: './plugins/financial-data.mjs'
+

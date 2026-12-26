@@ -1,0 +1,16 @@
+{
+  "name": "molidsh-lesson-01",
+  "private": true,
+  "type": "module",
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./search.patch.yml"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node mini-bundle.mjs"
+  }
+}

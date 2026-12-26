@@ -1,0 +1,4 @@
+- insert:
+    - id: my-search-bridge
+      name: './plugins/my-search-bridge.mjs'
+

@@ -1,5 +1,7 @@
 # MoliDSH
 
+[进入 LobsterAI 六课实战源码](LobsterAI/) · [阅读配套文章](https://moliq1.github.io/lobsterai-practice/)
+
 DeepSeek Harness 学习过程中的独立 TypeScript 教学实现。配合 [学习网站](https://moliq1.github.io/deepseek-harness/) 阅读；不是官方 DeepSeek Harness，也不是上游框架的复刻或兼容实现。
 
 | 源码 | 文章 | 运行 |
